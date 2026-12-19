@@ -1,6 +1,6 @@
 # Q Pinta?
 
-Recitales, fiestas y teatro en General Roca, Río Negro. Encontrá un plan y armá la salida con amigos.
+Recitales, fiestas y teatro en tu ciudad o en tu próximo destino. Encontrá un plan y armá la salida con amigos.
 
 ## Del chat a la calle
 
